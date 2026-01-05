@@ -7,9 +7,10 @@ interface StepProgressProps {
 }
 
 const steps = [
-  { id: WorkflowStep.INPUT, label: 'Input' },
-  { id: WorkflowStep.SCRAPING, label: 'Scraping' },
+  { id: WorkflowStep.INPUT, label: 'Target' },
+  { id: WorkflowStep.SCRAPING, label: 'Research' },
   { id: WorkflowStep.ANALYSIS, label: 'Analysis' },
+  { id: WorkflowStep.INGESTION, label: 'Ingestion' },
   { id: WorkflowStep.TRAINING, label: 'Training' },
   { id: WorkflowStep.VALIDATION, label: 'Validation' },
   { id: WorkflowStep.RESULT, label: 'Result' },
@@ -45,7 +46,7 @@ const StepProgress: React.FC<StepProgressProps> = ({ currentStep }) => {
                   <span className={`text-sm font-bold ${isActive ? 'text-white' : 'text-zinc-500'}`}>{idx + 1}</span>
                 )}
               </div>
-              <span className={`absolute -bottom-7 text-[10px] uppercase tracking-widest font-bold whitespace-nowrap ${
+              <span className={`absolute -bottom-7 text-[8px] uppercase tracking-widest font-black whitespace-nowrap ${
                 isActive ? 'text-zinc-300' : 'text-zinc-600'
               }`}>
                 {step.label}
