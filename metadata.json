@@ -1,0 +1,7 @@
+{
+  "name": "PredictiveInsight ML Platform",
+  "description": "An end-to-end machine learning workflow that answers complex questions by gathering real-time web data, analyzing trends, and training a specialized reasoning model.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
